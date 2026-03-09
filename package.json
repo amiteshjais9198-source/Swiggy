@@ -1,10 +1,10 @@
 {
   "name": "swiggy",
   "version": "1.0.0",
-  "scripts": {
-    "start": "parcel index.html",
-    "build": "parcel build index.html"
-  },
+"scripts": {
+  "start": "parcel index.html",
+  "build": "parcel build index.html"
+},
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",
     "@tailwindcss/postcss": "^4.1.18",

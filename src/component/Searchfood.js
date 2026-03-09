@@ -37,8 +37,12 @@ export default function Searchfood() {
         const data = JSON.parse(text);
 
         // 🔥 Find REGULAR section safely
-        const sections =
-          data?.data?.cards?.find((c) => c?.groupedCard)?.groupedCard?.cardGroupMap?.REGULAR?.cards || [];
+        const cards = data?.data?.cards || [];
+
+const grouped = cards.find((c) => c?.groupedCard);
+
+const sections =
+grouped?.groupedCard?.cardGroupMap?.REGULAR?.cards || [];
 
         let items = [];
 

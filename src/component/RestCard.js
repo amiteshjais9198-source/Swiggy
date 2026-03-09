@@ -1,6 +1,6 @@
 // thsi link for routing purposes that is given in the restmenu
 // thsi is for the restaurant cards in the food dleivery option
-import { Link } from "react-router"
+import { Link } from "react-router-dom";
 export default function RestCard({restinfo}){
     return(
 

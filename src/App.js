@@ -11,26 +11,31 @@ import { Provider } from "react-redux";
 import Checkout from "./component/Checkout";
 
 
-function App(){
 
-    return(
-        <>
-        <Provider store={store}>
-        <BrowserRouter>
-        <Routes>  
-            <Route path="/" element={<Home/>}></Route>
-             {/* this is nested whenever we will go to the all the three child then it will also handle the this paren it auto show up */}
-             <Route path="/" element={<SecondaryHome/>}>
-            <Route path="restaurant" element={<Restaurant/>}></Route>
-            <Route path="city/delhi/:id" element={<RestMenu/>}></Route>
-            <Route path="city/delhi/:id/search" element={<Searchfood/>}></Route>
-            </Route>
-            <Route path="/Checkout" element={<Checkout/>} ></Route>
+
+function App() {
+  return (
+    <Provider store={store}>
+      <BrowserRouter>
+        <Routes>
+
+          {/* Home */}
+          <Route path="/" element={<Home />} />
+
+          {/* Layout wrapper */}
+          <Route element={<SecondaryHome />}>
+            <Route path="/restaurant" element={<Restaurant />} />
+            <Route path="/city/delhi/:id" element={<RestMenu />} />
+            <Route path="/city/delhi/:id/search" element={<Searchfood />} />
+          </Route>
+
+          {/* Checkout */}
+          <Route path="/checkout" element={<Checkout />} />
+
         </Routes>
-        </BrowserRouter>
-        </Provider>
-        </>
-    )
+      </BrowserRouter>
+    </Provider>
+  );
 }
 
 ReactDOM.createRoot(document.getElementById("root")).render(<App/>)

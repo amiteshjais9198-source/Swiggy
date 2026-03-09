@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router";
+import { useParams } from "react-router-dom";
 import MenuCard from "./MenuCard";
 import MenucardShimmer from "./MenucardShimmer";
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
 // food delivery ke andar kisi card ko kholbne ke andar wala data se deal kr rhe 
 
 export default function RestMenu(){
